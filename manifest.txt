@@ -1,0 +1,39 @@
+# ProjectStardust asset manifest
+# The downloader (exe/bat) fetches THIS file at runtime.
+# To change the source or file set, edit 'base=' or 'file=' lines below. No rebuild needed.
+version=1.0
+base=https://raw.githubusercontent.com/PjStardust/ProjectStardust/main
+file=sharedassets4.assets
+file=sharedassets5.assets
+file=sharedassets6.assets
+file=sharedassets7.assets
+file=sharedassets8.assets
+file=sharedassets10.assets
+file=sharedassets11.assets
+file=sharedassets12.assets
+file=sharedassets15.assets
+file=sharedassets16.assets
+file=sharedassets17.assets
+file=sharedassets18.assets
+file=sharedassets20.assets
+file=sharedassets21.assets
+file=sharedassets22.assets
+file=sharedassets23.assets
+file=sharedassets24.assets
+file=sharedassets25.assets
+file=sharedassets26.assets
+file=sharedassets27.assets
+file=sharedassets29.assets
+file=sharedassets30.assets
+file=sharedassets31.assets
+file=sharedassets34.assets
+file=sharedassets35.assets
+file=sharedassets36.assets
+file=sharedassets37.assets
+file=sharedassets38.assets
+file=sharedassets42.assets
+file=sharedassets43.assets
+file=sharedassets45.assets
+file=sharedassets50.assets
+file=sharedassets51.assets
+file=sharedassets52.assets
